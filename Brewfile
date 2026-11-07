@@ -1,5 +1,3 @@
-tap "oven-sh/bun"
-tap "jesseduffield/lazydocker"
 tap "hashicorp/tap"
 
 cask "arc"
@@ -48,7 +46,7 @@ brew "k6"
 brew "watchexec"
 
 brew "colima"
-brew "jesseduffield/lazydocker/lazydocker"
+brew "lazydocker"
 
 brew "nvim"
 brew "tree-sitter-cli" # Needed by nvim-treesitter (main branch) to build parsers
