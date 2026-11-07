@@ -27,6 +27,7 @@ require("lazy").setup({
     -- git
     "tpope/vim-fugitive",
     "tpope/vim-rhubarb",
+    "lewis6991/gitsigns.nvim",
 
     -- used for autoformatting (prettier...)
     "stevearc/conform.nvim",
