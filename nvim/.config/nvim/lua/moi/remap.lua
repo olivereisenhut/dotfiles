@@ -20,3 +20,7 @@ vim.keymap.set("n", "k", "kzz")
 vim.keymap.set("n", "<leader>cfp", function()
 	vim.fn.setreg("*", vim.fn.expand("%"))
 end, { desc = "Copy the relative file path to system clipboard" })
+
+vim.keymap.set("n", "<leader>cfl", function()
+	vim.fn.setreg("*", vim.fn.expand("%:.") .. ":" .. vim.fn.line("."))
+end, { desc = "Copy the relative file path and line number to system clipboard" })
