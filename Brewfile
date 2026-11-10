@@ -32,7 +32,7 @@ brew "herdr"
 brew "direnv"
 
 brew "wget"
-brew "tldr"
+brew "tlrc"
 brew "tree"
 brew "diff-so-fancy"
 brew "jq"
