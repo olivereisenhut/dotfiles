@@ -1,4 +1,5 @@
 tap "hashicorp/tap"
+tap "smol-machines/tap"
 
 cask "arc"
 cask "firefox"
@@ -39,6 +40,7 @@ brew "jq"
 
 brew "awscli"
 brew "hashicorp/tap/terraform"
+brew "smol-machines/tap/smolvm"
 
 brew "gh"
 brew "hey"
