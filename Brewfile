@@ -37,6 +37,7 @@ brew "tlrc"
 brew "tree"
 brew "diff-so-fancy"
 brew "jq"
+brew "c2patool"
 
 brew "awscli"
 brew "hashicorp/tap/terraform"
