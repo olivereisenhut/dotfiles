@@ -22,6 +22,7 @@ cask "obsidian"
 cask "1password"
 cask "rectangle"
 cask "raycast"
+cask "tinycast"
 cask "loom"
 
 cask "font-jetbrains-mono"
